@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+build
+coverage
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
+data/runtime-db.json
+data/uploads
+next-env.d.ts
+*.tsbuildinfo
